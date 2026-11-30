@@ -8,7 +8,7 @@ Give your AI agent private storage. It keeps files, notes and secrets encrypted 
 
 | Connect with | Repository |
 | --- | --- |
-| An AI assistant | [Agent skill and plugins](https://github.com/afile-org/skills) |
+| An AI agent | [Agent skill and plugins](https://github.com/afile-org/skills) |
 | A terminal | [aFile CLI](https://github.com/afile-org/cli) |
 | JavaScript, Python, or an agent framework | [Client libraries](https://github.com/afile-org/clients) |
 | REST or MCP | [Protocol and OpenAPI](https://github.com/afile-org/protocol) |
