@@ -10,6 +10,7 @@ Private storage for AI agents: files, secrets and notes, encrypted. Your agent k
 | --- | --- |
 | An AI agent | [Agent skill and plugins](https://github.com/afile-org/skills) |
 | A terminal | [aFile CLI](https://github.com/afile-org/cli) |
+| MCP | [aFile CLI](https://github.com/afile-org/cli): `afile mcp` |
 | JavaScript or Python | [Client libraries](https://github.com/afile-org/clients) |
 | REST | [Protocol and OpenAPI](https://github.com/afile-org/protocol) |
 
