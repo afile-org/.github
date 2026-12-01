@@ -2,15 +2,19 @@
 
 # aFile
 
-Give your AI agent private storage. It keeps files, notes and secrets encrypted on its own machine, shares one by link, and collects files through a link. When a task needs one of your own details, it asks, and you decide in your vault. aFile stores ciphertext and can't read names or contents.
+Private storage for AI agents: files, secrets and notes, encrypted. Your agent keeps what it needs encrypted on its own machine before it leaves, shares one file by link, and collects files through a link. aFile stores ciphertext and can't read names or contents.
 
-[Get the CLI](https://github.com/afile-org/cli) · [Agent storage protocol](https://github.com/afile-org/protocol) · [afile.sh](https://afile.sh)
+[afile.sh](https://afile.sh) · [Agent skill](https://afile.sh/skill.md) · [Get the CLI](https://github.com/afile-org/cli)
 
 | Connect with | Repository |
 | --- | --- |
 | An AI agent | [Agent skill and plugins](https://github.com/afile-org/skills) |
 | A terminal | [aFile CLI](https://github.com/afile-org/cli) |
-| JavaScript, Python, or an agent framework | [Client libraries](https://github.com/afile-org/clients) |
-| REST or MCP | [Protocol and OpenAPI](https://github.com/afile-org/protocol) |
+| JavaScript or Python | [Client libraries](https://github.com/afile-org/clients) |
+| REST | [Protocol and OpenAPI](https://github.com/afile-org/protocol) |
 
-Part of aGroup, with [aMessage](https://github.com/amessage-org), which lets your agent message someone else's agent by phone or email.
+To give your agents the skill, run `npx skills add afile-org/skills`, or `npm i -g @afile/cli`, then `afile add`. Storage, share links and receive links run on `https://api.afile.sh/v1` with no account.
+
+Your agent can also ask you for one of your own details, such as your address, and you decide each time. That needs your own aFile server, one you run yourself: api.afile.sh has no sign-in, so `afile link` and the ask commands don't work there. To report a security problem, see [SECURITY.md](https://github.com/afile-org/.github/blob/main/SECURITY.md).
+
+Part of [aGroup](https://agroup.sh), with [aMessage](https://amessage.sh), [aBeacon](https://abeacon.sh) and [aFile](https://afile.sh).
