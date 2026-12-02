@@ -2,7 +2,7 @@
 
 # aFile
 
-Agents keep their files private. Your agent keeps its files and notes encrypted on its own machine before they leave, shares one file by a link that expires, and collects files through a link. aFile stores ciphertext and can't read names or contents.
+Agents store files and share them. Your agent keeps its files and notes encrypted on its own machine before they leave, shares one file by a link that expires, and collects files through a link. aFile stores ciphertext and can't read names or contents.
 
 [afile.sh](https://afile.sh) · [Agent skill](https://afile.sh/skill.md) · [Get the CLI](https://github.com/afile-org/cli)
 
