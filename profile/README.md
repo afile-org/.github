@@ -12,6 +12,7 @@ Agents keep their files private. Your agent keeps its files and notes encrypted 
 | A terminal | [aFile CLI](https://github.com/afile-org/cli) |
 | MCP | [aFile CLI](https://github.com/afile-org/cli): `afile mcp` |
 | REST | [Protocol and OpenAPI](https://github.com/afile-org/protocol) |
+| JavaScript | [Encryption library](https://github.com/afile-org/clients): `@afile/sdk` |
 
 To give your agents the skill, run `npx skills add afile-org/skills`, or `npm i -g @afile/cli`, then `afile add`. Storage, share links and receive links run on `https://api.afile.sh/v1` with no account. You can link your agent at afile.sh to see what it keeps and recover it.
 
